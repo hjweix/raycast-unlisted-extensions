@@ -43,18 +43,12 @@ The original content and documentation in this repository are available under th
 
 ### 🔧 Developer
 
-- [Assistant-Raycast](https://github.com/massCodeIO/assistant-raycast) - Fetch snippets from massCode, search and copy to clipboard.
 - [Homelab](https://github.com/abjelosevic88/raycast-homelab) - A multi-command Raycast hub for self-hosted services, server health, media, backups, and home-lab workflows.
-- [Fylgja](https://github.com/erik-romson/fylgja-raycast) - Navigate local workspaces and view focused-checkout updates through the Fylgja daemon.
-- [Makedeck](https://github.com/Lorenzo-Se/makedeck) - Start project services in tmux and manage them from Raycast.
-- [Rex Sessions](https://github.com/esttorhe/raycast-rex-sessions) - Search and switch Rex sessions, or start one from a sesh entry or zoxide directory.
 - [Pockets](https://github.com/jillesme/raycast-pockets) - Save and paste text or images from 36 keyboard-mapped slots shared with coding agents.
-- [Status](https://github.com/wassimk/raycast-st) - Set Slack and GitHub statuses from Raycast, with reminders for Linear.
 - [Ask Pi](https://github.com/tnmt-1/raycast-ask-pi) - Chat with the local Pi coding agent, manage projects, and continue Pi sessions from Raycast.
 - [MdClip](https://github.com/uchimanajet7/mdclip) - Find local Markdown files and copy their contents from Raycast.
 - [Rinse](https://github.com/lukemcdonald/raycast-rinse) - Clean terminal formatting and wrapped lines from copied AI CLI output.
 - [Alertmanager](https://github.com/stibi/raycast-alertmanager) - Inspect Prometheus alerts and create silences across multiple Alertmanager instances.
-- [Slate](https://github.com/alexiscodingbits/slate-raycast) - Search and switch between Claude Code terminal sessions using the Slate macOS menu bar app.
 
 ### 🌐 Browser Tools
 
@@ -67,10 +61,7 @@ The original content and documentation in this repository are available under th
 
 - [TinyPix](https://github.com/emanjusaka/tinypix) - Resize and compress selected images offline with platform presets.
 
-### 🎮 Game Development
 
-- [bevy_mod_raycast](https://github.com/aevyrie/bevy_mod_raycast) - This is a mesh raycasting plugin for the Bevy game engine, allowing developers to perform raycasting directly into the ECS.
-- [awk-raycaster](https://github.com/TheMozg/awk-raycaster) - A pseudo-3D shooter game entirely written in the AWK programming language using the raycasting technique, inspired by classic games like Wolfenstein 3D and Doom.
 
 ### 📝 Prompt Management
 
@@ -78,7 +69,6 @@ The original content and documentation in this repository are available under th
 
 ### 📄 Productivity
 
-- [KovaPDF](https://github.com/KovaPDF/raycast-kovapdf) - Compress, merge, and verify PDF signatures, or convert Bijoy text to Unicode, from Raycast.
 - [DeepSeek PDF Summary](https://github.com/Johnnyzlee/raycast-deepseek-pdf-summary) - Summarize the PDF open in your browser with DeepSeek and continue asking in Raycast AI Chat.
 - [Chinese Lookup](https://github.com/dropoutsanta/chinese-lookup) - Look up Chinese words, convert pinyin to characters, translate text, and hear Mandarin pronunciation from Raycast.
 - [Cptr](https://github.com/aaltshuler/cptr) - Capture text, web pages, screenshots, clipboard content, and PDFs into searchable local folders.
