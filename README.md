@@ -50,6 +50,7 @@ The original content and documentation in this repository are available under th
 - [Rinse](https://github.com/lukemcdonald/raycast-rinse) - Clean terminal formatting and wrapped lines from copied AI CLI output.
 - [Alertmanager](https://github.com/stibi/raycast-alertmanager) - Inspect Prometheus alerts and create silences across multiple Alertmanager instances.
 - [Omok](https://github.com/junghwan16/raycast-query-desk) - Query MySQL and Athena from Raycast, browse results, and copy selected rows.
+- [Port Killer](https://github.com/gzimbron/raycast-port-killer) - Find, inspect, and terminate processes listening on local TCP ports from Raycast.
 
 ### 🌐 Browser Tools
 
@@ -73,5 +74,6 @@ The original content and documentation in this repository are available under th
 - [DeepSeek PDF Summary](https://github.com/Johnnyzlee/raycast-deepseek-pdf-summary) - Summarize the PDF open in your browser with DeepSeek and continue asking in Raycast AI Chat.
 - [Chinese Lookup](https://github.com/dropoutsanta/chinese-lookup) - Look up Chinese words, convert pinyin to characters, translate text, and hear Mandarin pronunciation from Raycast.
 - [Cptr](https://github.com/aaltshuler/cptr) - Capture text, web pages, screenshots, clipboard content, and PDFs into searchable local folders.
+- [Screen Magnifier](https://github.com/desw0lf/screen-magnifier) - Magnify the screen around your cursor and copy colors in multiple formats.
 
 ---
