@@ -49,6 +49,7 @@ The original content and documentation in this repository are available under th
 - [MdClip](https://github.com/uchimanajet7/mdclip) - Find local Markdown files and copy their contents from Raycast.
 - [Rinse](https://github.com/lukemcdonald/raycast-rinse) - Clean terminal formatting and wrapped lines from copied AI CLI output.
 - [Alertmanager](https://github.com/stibi/raycast-alertmanager) - Inspect Prometheus alerts and create silences across multiple Alertmanager instances.
+- [Omok](https://github.com/junghwan16/raycast-query-desk) - Query MySQL and Athena from Raycast, browse results, and copy selected rows.
 
 ### 🌐 Browser Tools
 
