@@ -62,6 +62,7 @@ The original content and documentation in this repository are available under th
 ### 🖼️ Media
 
 - [TinyPix](https://github.com/emanjusaka/tinypix) - Resize and compress selected images offline with platform presets.
+- [Android TV Remote](https://github.com/adventures92/raycast-extensions/tree/ext/android-tv-remote/extensions/android-tv-remote) - Pair with Android TV devices and control playback, apps, and volume from Raycast.
 
 
 
@@ -74,6 +75,7 @@ The original content and documentation in this repository are available under th
 - [DeepSeek PDF Summary](https://github.com/Johnnyzlee/raycast-deepseek-pdf-summary) - Summarize the PDF open in your browser with DeepSeek and continue asking in Raycast AI Chat.
 - [Chinese Lookup](https://github.com/dropoutsanta/chinese-lookup) - Look up Chinese words, convert pinyin to characters, translate text, and hear Mandarin pronunciation from Raycast.
 - [Cptr](https://github.com/aaltshuler/cptr) - Capture text, web pages, screenshots, clipboard content, and PDFs into searchable local folders.
+- [Display Manager](https://github.com/emaba/raycast-display-manager) - Move, swap, and gather windows across connected displays from Raycast.
 - [Screen Magnifier](https://github.com/desw0lf/screen-magnifier) - Magnify the screen around your cursor and copy colors in multiple formats.
 
 ---
