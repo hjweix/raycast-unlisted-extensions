@@ -64,6 +64,7 @@ The original content and documentation in this repository are available under th
 
 - [TinyPix](https://github.com/emanjusaka/tinypix) - Resize and compress selected images offline with platform presets.
 - [Android TV Remote](https://github.com/adventures92/raycast-extensions/tree/ext/android-tv-remote/extensions/android-tv-remote) - Pair with Android TV devices and control playback, apps, and volume from Raycast.
+- [LGTM](https://github.com/shon0/raycast-lgtm) - Browse your saved LGTMoon images from Raycast and paste them as Markdown.
 
 
 
@@ -79,5 +80,6 @@ The original content and documentation in this repository are available under th
 - [Display Manager](https://github.com/emaba/raycast-display-manager) - Move, swap, and gather windows across connected displays from Raycast.
 - [Screen Magnifier](https://github.com/desw0lf/screen-magnifier) - Magnify the screen around your cursor and copy colors in multiple formats.
 - [Kick](https://github.com/sidkhuntia/kick) - List, hide, and quit running Mac apps individually or in batches from Raycast.
+- [Cloud OCR](https://github.com/neilforest7/raycast-cloud-ocr) - Recognize text from screen selections, full-screen captures, or clipboard images with configurable cloud OCR services or Ollama.
 
 ---
