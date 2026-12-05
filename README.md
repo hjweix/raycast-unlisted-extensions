@@ -51,6 +51,7 @@ The original content and documentation in this repository are available under th
 - [Alertmanager](https://github.com/stibi/raycast-alertmanager) - Inspect Prometheus alerts and create silences across multiple Alertmanager instances.
 - [Omok](https://github.com/junghwan16/raycast-query-desk) - Query MySQL and Athena from Raycast, browse results, and copy selected rows.
 - [Port Killer](https://github.com/gzimbron/raycast-port-killer) - Find, inspect, and terminate processes listening on local TCP ports from Raycast.
+- [GitHub Repo Search](https://github.com/jmblog/raycast-gh-repo) - Search repositories from configured GitHub accounts and organizations, then open or copy their URLs.
 
 ### 🌐 Browser Tools
 
@@ -63,6 +64,7 @@ The original content and documentation in this repository are available under th
 
 - [TinyPix](https://github.com/emanjusaka/tinypix) - Resize and compress selected images offline with platform presets.
 - [Android TV Remote](https://github.com/adventures92/raycast-extensions/tree/ext/android-tv-remote/extensions/android-tv-remote) - Pair with Android TV devices and control playback, apps, and volume from Raycast.
+- [LGTM](https://github.com/shon0/raycast-lgtm) - Browse your saved LGTMoon images from Raycast and paste them as Markdown.
 
 
 
@@ -77,5 +79,7 @@ The original content and documentation in this repository are available under th
 - [Cptr](https://github.com/aaltshuler/cptr) - Capture text, web pages, screenshots, clipboard content, and PDFs into searchable local folders.
 - [Display Manager](https://github.com/emaba/raycast-display-manager) - Move, swap, and gather windows across connected displays from Raycast.
 - [Screen Magnifier](https://github.com/desw0lf/screen-magnifier) - Magnify the screen around your cursor and copy colors in multiple formats.
+- [Kick](https://github.com/sidkhuntia/kick) - List, hide, and quit running Mac apps individually or in batches from Raycast.
+- [Cloud OCR](https://github.com/neilforest7/raycast-cloud-ocr) - Recognize text from screen selections, full-screen captures, or clipboard images with configurable cloud OCR services or Ollama.
 
 ---
