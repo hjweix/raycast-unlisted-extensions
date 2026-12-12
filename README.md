@@ -64,7 +64,6 @@ The original content and documentation in this repository are available under th
 
 - [TinyPix](https://github.com/emanjusaka/tinypix) - Resize and compress selected images offline with platform presets.
 - [Android TV Remote](https://github.com/adventures92/raycast-extensions/tree/ext/android-tv-remote/extensions/android-tv-remote) - Pair with Android TV devices and control playback, apps, and volume from Raycast.
-- [LGTM](https://github.com/shon0/raycast-lgtm) - Browse your saved LGTMoon images from Raycast and paste them as Markdown.
 
 
 
