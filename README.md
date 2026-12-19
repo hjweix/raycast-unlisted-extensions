@@ -82,5 +82,6 @@ The original content and documentation in this repository are available under th
 - [Screen Magnifier](https://github.com/desw0lf/screen-magnifier) - Magnify the screen around your cursor and copy colors in multiple formats.
 - [Kick](https://github.com/sidkhuntia/kick) - List, hide, and quit running Mac apps individually or in batches from Raycast.
 - [Cloud OCR](https://github.com/neilforest7/raycast-cloud-ocr) - Recognize text from screen selections, full-screen captures, or clipboard images with configurable cloud OCR services or Ollama.
+- [QuickBrief](https://github.com/miketaheny/quickbrief) - Save web pages as Raycast Quicklinks, summarize them with configurable AI providers, and create digests.
 
 ---
