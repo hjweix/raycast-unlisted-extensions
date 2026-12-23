@@ -83,5 +83,6 @@ The original content and documentation in this repository are available under th
 - [Kick](https://github.com/sidkhuntia/kick) - List, hide, and quit running Mac apps individually or in batches from Raycast.
 - [Cloud OCR](https://github.com/neilforest7/raycast-cloud-ocr) - Recognize text from screen selections, full-screen captures, or clipboard images with configurable cloud OCR services or Ollama.
 - [QuickBrief](https://github.com/miketaheny/quickbrief) - Save web pages as Raycast Quicklinks, summarize them with configurable AI providers, and create digests.
+- [My Habits](https://github.com/guiroquue/raycast-my-habits) - Track personal habits with flexible schedules, daily check-ins, history, and widgets in Raycast.
 
 ---
