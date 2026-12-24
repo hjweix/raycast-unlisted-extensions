@@ -66,6 +66,8 @@ The original content and documentation in this repository are available under th
 - [Android TV Remote](https://github.com/adventures92/raycast-extensions/tree/ext/android-tv-remote/extensions/android-tv-remote) - Pair with Android TV devices and control playback, apps, and volume from Raycast.
 - [Mini Piano](https://github.com/nicolas-webdev/raycast-mini-piano) - Play a tiny synthesized piano from Raycast by typing notes on your keyboard.
 - [Compress Clipboard Image](https://github.com/onlyzdd/compress-clipboard-image) - Compress a copied image and replace it on the clipboard for quick pasting.
+- [Video to Audio](https://github.com/m-moravcik/raycast-video-to-audio) - Extract audio from selected videos to M4A or MP3 locally with FFmpeg in Raycast.
+- [Image & Video Search](https://github.com/adamholter/raycast-image-search) - Find images, GIFs, and video clips in Raycast and paste them into the active app.
 
 
 
