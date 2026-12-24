@@ -66,6 +66,8 @@ The original content and documentation in this repository are available under th
 - [Android TV Remote](https://github.com/adventures92/raycast-extensions/tree/ext/android-tv-remote/extensions/android-tv-remote) - Pair with Android TV devices and control playback, apps, and volume from Raycast.
 - [Mini Piano](https://github.com/nicolas-webdev/raycast-mini-piano) - Play a tiny synthesized piano from Raycast by typing notes on your keyboard.
 - [Compress Clipboard Image](https://github.com/onlyzdd/compress-clipboard-image) - Compress a copied image and replace it on the clipboard for quick pasting.
+- [Video to Audio](https://github.com/m-moravcik/raycast-video-to-audio) - Extract audio from selected videos to M4A or MP3 locally with FFmpeg in Raycast.
+- [Image & Video Search](https://github.com/adamholter/raycast-image-search) - Find images, GIFs, and video clips in Raycast and paste them into the active app.
 
 
 
@@ -83,5 +85,6 @@ The original content and documentation in this repository are available under th
 - [Kick](https://github.com/sidkhuntia/kick) - List, hide, and quit running Mac apps individually or in batches from Raycast.
 - [Cloud OCR](https://github.com/neilforest7/raycast-cloud-ocr) - Recognize text from screen selections, full-screen captures, or clipboard images with configurable cloud OCR services or Ollama.
 - [QuickBrief](https://github.com/miketaheny/quickbrief) - Save web pages as Raycast Quicklinks, summarize them with configurable AI providers, and create digests.
+- [My Habits](https://github.com/guiroquue/raycast-my-habits) - Track personal habits with flexible schedules, daily check-ins, history, and widgets in Raycast.
 
 ---
