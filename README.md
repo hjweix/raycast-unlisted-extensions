@@ -52,6 +52,7 @@ The original content and documentation in this repository are available under th
 - [Omok](https://github.com/junghwan16/raycast-query-desk) - Query MySQL and Athena from Raycast, browse results, and copy selected rows.
 - [Port Killer](https://github.com/gzimbron/raycast-port-killer) - Find, inspect, and terminate processes listening on local TCP ports from Raycast.
 - [GitHub Repo Search](https://github.com/jmblog/raycast-gh-repo) - Search repositories from configured GitHub accounts and organizations, then open or copy their URLs.
+- [Cloudflare R2](https://github.com/Aboceder/cloudflare-r2-manager) - Browse, preview, upload, and delete Cloudflare R2 objects from Raycast, with clipboard uploads and presigned URLs.
 
 ### 🌐 Browser Tools
 
